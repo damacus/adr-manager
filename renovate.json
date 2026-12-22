@@ -65,5 +65,8 @@
         "pinDigest"
       ]
     }
-  ]
+  ],
+  "vulnerabilityAlerts": {
+    "automerge": false
+  }
 }
