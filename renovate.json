@@ -47,6 +47,26 @@
         "!typescript",
         "!@types/node"
       ]
+    },
+    {
+      "extends": [
+        "github>damacus/renovate-config:checkedAutomerge"
+      ],
+      "matchPackageNames": [
+        "*"
+      ]
+    },
+    {
+      "extends": [
+        "github>damacus/renovate-config:manualDigestUpdates"
+      ],
+      "matchUpdateTypes": [
+        "digest",
+        "pinDigest"
+      ]
     }
-  ]
+  ],
+  "vulnerabilityAlerts": {
+    "automerge": false
+  }
 }
